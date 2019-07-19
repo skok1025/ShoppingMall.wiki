@@ -54,12 +54,12 @@
 |                 |                                        | 관리자 상품상세옵션 수정 API            | PUT    | /api/admin/goods/option       | 7월 22일 | 2H           |          |          |                         |                                                 |
 |                 |                                        | 관리자 상품상세옵션 삭제 API            | DELETE | /api/admin/goods/option       | 7월 22일 | 2H           |          |          |                         |                                                 |
 |                 | 관리자 카테고리 관리(Admin-Controller) | 관리자 1차 카테고리 등록 API (완)       | POST   | /api/admin/bigcategory        | 7월 17일 | 1H           | 7월 17일 | 1.5H     | [링크](#7-관리자-1차-카테고리-등록-API)                         | mapper id duplicate 문제 해결                   |
-|                 |                                        | 관리자 1차 카테고리 수정 API (완)       | PUT    | /api/admin/bigcategory        | 7월 17일 | 0.5H         | 7월 17일 | 0.5H     | [링크](#8-관리자-1차-카테고리-등록-API)                        |                                                 |
-|                 |                                        | 관리자 1차 카테고리 삭제 API (완)\_     | DELETE | /api/admin/bigcategory        | 7월 17일 | 1H           | 7월 17일 | 2H       |                         | 2차카테고리 등 외래키 제거에 따른 프로시저 고민 |
-|                 |                                        | 관리자 2차 카테고리 등록 API (완)       | POST   | /api/admin/smallcategory      | 7월 17일 | 0.5H         | 7월 17일 | 0.5H     |                         | 최대 길이 10 Valid                              |
-|                 |                                        | 관리자 2차 카테고리 수정 API (완)       | PUT    | /api/admin/smallcategory      | 7월 17일 | 0.5H         | 7월 17일 | 0.5H     |                         |                                                 |
-|                 |                                        | 관리자 2차 카테고리 삭제 API (완)       | DELETE | /api/admin/smallcategory      | 7월 18일 | 0.6H         | 7월 18일 | 0.5H     |                         |                                                 |
-|                 |                                        | 관리자 카테고리 목록 조회 API (완)      | GET    | /api/admin/category/list      | 7월 18일 | 2H           | 7월 18일 | 1H       |                         |                                                 |
+|                 |                                        | 관리자 1차 카테고리 수정 API (완)       | PUT    | /api/admin/bigcategory        | 7월 17일 | 0.5H         | 7월 17일 | 0.5H     | [링크](#8-관리자-1차-카테고리-수정-API)                        |                                                 |
+|                 |                                        | 관리자 1차 카테고리 삭제 API (완)\_     | DELETE | /api/admin/bigcategory        | 7월 17일 | 1H           | 7월 17일 | 2H       |  [링크](#9-관리자-1차-카테고리-삭제-API)                       | 2차카테고리 등 외래키 제거에 따른 프로시저 고민 |
+|                 |                                        | 관리자 2차 카테고리 등록 API (완)       | POST   | /api/admin/smallcategory      | 7월 17일 | 0.5H         | 7월 17일 | 0.5H     |  [링크](#10-관리자-2차-카테고리-등록-API)                       | 최대 길이 10 Valid                              |
+|                 |                                        | 관리자 2차 카테고리 수정 API (완)       | PUT    | /api/admin/smallcategory      | 7월 17일 | 0.5H         | 7월 17일 | 0.5H     |  [링크](#11-관리자-2차-카테고리-수정-API)                       |                                                 |
+|                 |                                        | 관리자 2차 카테고리 삭제 API (완)       | DELETE | /api/admin/smallcategory      | 7월 18일 | 0.6H         | 7월 18일 | 0.5H     |  [링크](#12-관리자-2차-카테고리-삭제-API)                       |                                                 |
+|                 |                                        | 관리자 카테고리 목록 조회 API (완)      | GET    | /api/admin/category/list      | 7월 18일 | 2H           | 7월 18일 | 1H       |    [링크](#13-관리자-카테고리-목록-조회-API)                     |                                                 |
 |                 | 관리자 주문 관리(Admin-Controller)     | 관리자 주문 내역조회 API                | GET    | /api/admin/orderlist          | 7월 23일 | 2H           |          |          |                         |                                                 |
 |                 |                                        | 관리자 주문취소 내역조회 API            | GET    | /api/admin/ordercancellist    | 7월 23일 | 2H           |          |          |                         |                                                 |
 |                 | 괸리자 회원 관리(Admin-Controller)     | 관리자 회원 정보 조회 API               | GET    | /api/admin/member             | 7월 24일 | 2H           |          |          |                         |                                                 |
@@ -633,8 +633,9 @@
 
 ---
 
-로그인 API (/api/customer/auth)
--------------------------------
+## 4 로그인 API 
+### (/api/customer/auth)
+
 
 #### ■ request: post
 
@@ -766,7 +767,8 @@
 
 ---
 
-아이디 중복확인 API (/api/customer/checkId)
+## 5 아이디 중복확인 API 
+### (/api/customer/checkId)
 -------------------------------------------
 
 #### ■ request: get
@@ -851,7 +853,8 @@ public ResponseEntity<JSONResult> CheckId(String id) {
 관리자 카테고리 관리 (Admin-Controller) API List
 ================================================
 
-관리자 1차 카테고리 등록 API (/api/admin/bigcategory)
+## 6 관리자 1차 카테고리 등록 API 
+### (/api/admin/bigcategory)
 -----------------------------------------------------
 
 #### ■ request: post
@@ -946,7 +949,8 @@ public ResponseEntity<JSONResult> CheckId(String id) {
 
 ---
 
-관리자 1차 카테고리 수정 API (/api/admin/bigcategory)
+## 7 관리자 1차 카테고리 수정 API 
+### (/api/admin/bigcategory)
 -----------------------------------------------------
 
 #### ■ request: put
@@ -1068,7 +1072,8 @@ public ResponseEntity<JSONResult> CheckId(String id) {
 
 ---
 
-관리자 1차 카테고리 삭제 API (/api/admin/bigcategory)
+## 8 관리자 1차 카테고리 삭제 API 
+### (/api/admin/bigcategory)
 -----------------------------------------------------
 
 #### ■ request: delete
@@ -1126,7 +1131,8 @@ public ResponseEntity<JSONResult> CheckId(String id) {
 
 ---
 
-관리자 2차 카테고리 등록 API (/api/admin/smallcategory)
+## 9 관리자 2차 카테고리 등록 API 
+### (/api/admin/smallcategory)
 -------------------------------------------------------
 
 #### ■ request: post
@@ -1224,7 +1230,8 @@ public void testAddSmallCategory_Fail() throws Exception{
 
 ---
 
-관리자 2차 카테고리 수정 API (/api/admin/smallcategory)
+## 10 관리자 2차 카테고리 수정 API 
+### (/api/admin/smallcategory)
 -------------------------------------------------------
 
 #### ■ request: put
@@ -1323,7 +1330,8 @@ public void testModifySmallCategory_Fail() throws Exception{
 
 ---
 
-관리자 2차 카테고리 삭제 API (/api/admin/smallcategory)
+## 11 관리자 2차 카테고리 삭제 API 
+### (/api/admin/smallcategory)
 -------------------------------------------------------
 
 #### ■ request: delete
@@ -1381,7 +1389,8 @@ public void testRemoveSmallCategory() throws Exception{
 
 ---
 
-관리자 카테고리 목록조회 API (/api/admin/category/list)
+## 12 관리자 카테고리 목록조회 API 
+### (/api/admin/category/list)
 -------------------------------------------------------
 
 #### ■ request: get

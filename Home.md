@@ -85,7 +85,7 @@
 회원계정 (Customer-Controller) API List
 =======================================
 
-##1 회원가입 API
+## 1 회원가입 API
 
 ### (/api/customer/account)
 

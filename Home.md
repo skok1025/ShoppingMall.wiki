@@ -535,8 +535,9 @@
 
 ---
 
-회원탈퇴 API (/api/customer/account)
-------------------------------------
+## 4 회원탈퇴 API 
+### (/api/customer/account)
+
 
 #### ■ request: delete
 
@@ -633,7 +634,7 @@
 
 ---
 
-## 4 로그인 API 
+## 5 로그인 API 
 ### (/api/customer/auth)
 
 
@@ -767,7 +768,7 @@
 
 ---
 
-## 5 아이디 중복확인 API 
+## 6 아이디 중복확인 API 
 ### (/api/customer/checkId)
 -------------------------------------------
 
@@ -853,7 +854,7 @@ public ResponseEntity<JSONResult> CheckId(String id) {
 관리자 카테고리 관리 (Admin-Controller) API List
 ================================================
 
-## 6 관리자 1차 카테고리 등록 API 
+## 7 관리자 1차 카테고리 등록 API 
 ### (/api/admin/bigcategory)
 -----------------------------------------------------
 
@@ -949,7 +950,7 @@ public ResponseEntity<JSONResult> CheckId(String id) {
 
 ---
 
-## 7 관리자 1차 카테고리 수정 API 
+## 8 관리자 1차 카테고리 수정 API 
 ### (/api/admin/bigcategory)
 -----------------------------------------------------
 
@@ -1072,7 +1073,7 @@ public ResponseEntity<JSONResult> CheckId(String id) {
 
 ---
 
-## 8 관리자 1차 카테고리 삭제 API 
+## 9 관리자 1차 카테고리 삭제 API 
 ### (/api/admin/bigcategory)
 -----------------------------------------------------
 
@@ -1131,7 +1132,7 @@ public ResponseEntity<JSONResult> CheckId(String id) {
 
 ---
 
-## 9 관리자 2차 카테고리 등록 API 
+## 10 관리자 2차 카테고리 등록 API 
 ### (/api/admin/smallcategory)
 -------------------------------------------------------
 
@@ -1230,7 +1231,7 @@ public void testAddSmallCategory_Fail() throws Exception{
 
 ---
 
-## 10 관리자 2차 카테고리 수정 API 
+## 11 관리자 2차 카테고리 수정 API 
 ### (/api/admin/smallcategory)
 -------------------------------------------------------
 
@@ -1330,7 +1331,7 @@ public void testModifySmallCategory_Fail() throws Exception{
 
 ---
 
-## 11 관리자 2차 카테고리 삭제 API 
+## 12 관리자 2차 카테고리 삭제 API 
 ### (/api/admin/smallcategory)
 -------------------------------------------------------
 
@@ -1389,7 +1390,7 @@ public void testRemoveSmallCategory() throws Exception{
 
 ---
 
-## 12 관리자 카테고리 목록조회 API 
+## 13 관리자 카테고리 목록조회 API 
 ### (/api/admin/category/list)
 -------------------------------------------------------
 

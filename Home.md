@@ -23,10 +23,10 @@
 |-----------------|----------------------------------------|-----------------------------------------|--------|-------------------------------|----------|--------------|----------|----------|-------------------------|-------------------------------------------------|
 | 사용자 시나리오 | 회원계정(Customer-Controller)          | 회원가입 API (완)                       | POST   | /api/customer/account         | 7월 16일 | 2H           | 7월 16일 | 1.5H     | [링크](#1-회원가입-API) |                                                 |
 |                 |                                        | 회원정보수정 API (완)                   | PUT    | /api/customer/account         | 7월 16일 | 2H           | 7월 16일 | 1H       | [링크](#2-회원정보수정-API)                        |                                                 |
-|                 |                                        | 회원비밀번호 수정 API (완)              | PUT    | /api/customer/account/pw      | 7월 16일 | 1H           | 7월 16일 | 1H       |                         |                                                 |
-|                 |                                        | 회원탈퇴 API (완)                       | DELETE | /api/customer/account         | 7월 16일 | 2H           | 7월 16일 | 1H       |                         |                                                 |
-|                 |                                        | 로그인 API -(완)                        | POST   | /api/customer/auth            | 7월 16일 | 2H           | 7월 16일 | 1H       |                         |                                                 |
-|                 |                                        | 아이디 중복확인 API (완)                | GET    | /api/customer/checkid         | 7월 16일 | 1H           | 7월 16일 | 0.5H     |                         |                                                 |
+|                 |                                        | 회원비밀번호 수정 API (완)              | PUT    | /api/customer/account/pw      | 7월 16일 | 1H           | 7월 16일 | 1H       | [링크](#3-회원비밀번호-수정-API)                        |                                                 |
+|                 |                                        | 회원탈퇴 API (완)                       | DELETE | /api/customer/account         | 7월 16일 | 2H           | 7월 16일 | 1H       | [링크](#4-회원탈퇴-API)                        |                                                 |
+|                 |                                        | 로그인 API -(완)                        | POST   | /api/customer/auth            | 7월 16일 | 2H           | 7월 16일 | 1H       |  [링크](#5-로그인-API)                       |                                                 |
+|                 |                                        | 아이디 중복확인 API (완)                | GET    | /api/customer/checkid         | 7월 16일 | 1H           | 7월 16일 | 0.5H     |   [링크](#6-아이디-중복확인-API)                      |                                                 |
 |                 |                                        | 회원 이용약관 등록 API                  | POST   | /api/customer/terms           | !        | 2H           |          |          |                         |                                                 |
 |                 |                                        | 회원 이용약관 조회 API                  | GET    | /api/customer/terms           | !        | 2H           |          |          |                         |                                                 |
 |                 |                                        | 회원 이용약관 삭제 API                  | DELETE | /api/customer/terms           | !        | 2H           |          |          |                         |                                                 |
@@ -53,8 +53,8 @@
 |                 |                                        | 관리자 상품상세옵션 등록 API            | POST   | /api/admin/goods/option       | 7월 22일 | 2H           |          |          |                         |                                                 |
 |                 |                                        | 관리자 상품상세옵션 수정 API            | PUT    | /api/admin/goods/option       | 7월 22일 | 2H           |          |          |                         |                                                 |
 |                 |                                        | 관리자 상품상세옵션 삭제 API            | DELETE | /api/admin/goods/option       | 7월 22일 | 2H           |          |          |                         |                                                 |
-|                 | 관리자 카테고리 관리(Admin-Controller) | 관리자 1차 카테고리 등록 API (완)       | POST   | /api/admin/bigcategory        | 7월 17일 | 1H           | 7월 17일 | 1.5H     |                         | mapper id duplicate 문제 해결                   |
-|                 |                                        | 관리자 1차 카테고리 수정 API (완)       | PUT    | /api/admin/bigcategory        | 7월 17일 | 0.5H         | 7월 17일 | 0.5H     |                         |                                                 |
+|                 | 관리자 카테고리 관리(Admin-Controller) | 관리자 1차 카테고리 등록 API (완)       | POST   | /api/admin/bigcategory        | 7월 17일 | 1H           | 7월 17일 | 1.5H     | [링크](#7-관리자-1차-카테고리-등록-API)                         | mapper id duplicate 문제 해결                   |
+|                 |                                        | 관리자 1차 카테고리 수정 API (완)       | PUT    | /api/admin/bigcategory        | 7월 17일 | 0.5H         | 7월 17일 | 0.5H     | [링크](#8-관리자-1차-카테고리-등록-API)                        |                                                 |
 |                 |                                        | 관리자 1차 카테고리 삭제 API (완)\_     | DELETE | /api/admin/bigcategory        | 7월 17일 | 1H           | 7월 17일 | 2H       |                         | 2차카테고리 등 외래키 제거에 따른 프로시저 고민 |
 |                 |                                        | 관리자 2차 카테고리 등록 API (완)       | POST   | /api/admin/smallcategory      | 7월 17일 | 0.5H         | 7월 17일 | 0.5H     |                         | 최대 길이 10 Valid                              |
 |                 |                                        | 관리자 2차 카테고리 수정 API (완)       | PUT    | /api/admin/smallcategory      | 7월 17일 | 0.5H         | 7월 17일 | 0.5H     |                         |                                                 |
@@ -404,8 +404,9 @@
 
 ---
 
-회원비밀번호 수정 API (/api/customer/account/pw)
-------------------------------------------------
+## 3 회원비밀번호 수정 API 
+### (/api/customer/account/pw)
+
 
 #### ■ request: put
 

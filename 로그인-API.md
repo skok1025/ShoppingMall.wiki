@@ -1,7 +1,7 @@
 
 ---
 
-5 로그인 API
+로그인 API
 ------------
 
 ### (/api/customer/auth)

@@ -1,5 +1,5 @@
 
-1 회원가입 API (회원계정 (Customer-Controller) API)
+회원가입 API (회원계정 (Customer-Controller) API)
 --------------
 
 ### (/api/customer/account)

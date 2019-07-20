@@ -1,3 +1,9 @@
+## 시나리오
+-----------
+
+<a href='docs/시나리오.md'>시나리오 링크</a>
+
+
 ## 응답 코드
 -----------
 
@@ -19,62 +25,63 @@
 <API List 일정표>
 =================
 
-| ﻿시나리오        | 분류                                   | API                                     | 방식   | URL                           | 예상일정 | 예상소요시간 | 개발일정 | 개발시간 | 코드 링크               | 비고                                            |
-|-----------------|----------------------------------------|-----------------------------------------|--------|-------------------------------|----------|--------------|----------|----------|-------------------------|-------------------------------------------------|
-| 사용자 시나리오 | 회원계정(Customer-Controller)          | 회원가입 API (완)                       | POST   | /api/customer/account         | 7월 16일 | 2H           | 7월 16일 | 1.5H     | [링크](#1-회원가입-API) |                                                 |
-|                 |                                        | 회원정보수정 API (완)                   | PUT    | /api/customer/account         | 7월 16일 | 2H           | 7월 16일 | 1H       | [링크](#2-회원정보수정-API)                        |                                                 |
-|                 |                                        | 회원비밀번호 수정 API (완)              | PUT    | /api/customer/account/pw      | 7월 16일 | 1H           | 7월 16일 | 1H       | [링크](#3-회원비밀번호-수정-API)                        |                                                 |
-|                 |                                        | 회원탈퇴 API (완)                       | DELETE | /api/customer/account         | 7월 16일 | 2H           | 7월 16일 | 1H       | [링크](#4-회원탈퇴-API)                        |                                                 |
-|                 |                                        | 로그인 API -(완)                        | POST   | /api/customer/auth            | 7월 16일 | 2H           | 7월 16일 | 1H       |  [링크](#5-로그인-API)                       |                                                 |
-|                 |                                        | 아이디 중복확인 API (완)                | GET    | /api/customer/checkid         | 7월 16일 | 1H           | 7월 16일 | 0.5H     |   [링크](#6-아이디-중복확인-API)                      |                                                 |
-|                 |                                        | 회원 이용약관 등록 API                  | POST   | /api/customer/terms           | !        | 2H           |          |          |                         |                                                 |
-|                 |                                        | 회원 이용약관 조회 API                  | GET    | /api/customer/terms           | !        | 2H           |          |          |                         |                                                 |
-|                 |                                        | 회원 이용약관 삭제 API                  | DELETE | /api/customer/terms           | !        | 2H           |          |          |                         |                                                 |
-|                 |                                        |                                         |        |                               |          | 2H           |          |          |                         |                                                 |
-|                 | 장바구니(Basket-Controller)            | 장바구니추가 API -                      | POST   | /api/basket/add/              | 7월 23일 | 2H           |          |          |                         |                                                 |
-|                 |                                        | 장바구니조회 API -                      | GET    | /api/basket/list              | 7월 23일 | 2H           |          |          |                         |                                                 |
-|                 |                                        | 장바구니수정 API -                      | PUT    | /api/basket/modify            | 7월 24일 | 2H           |          |          |                         |                                                 |
-|                 |                                        | 장바구니상품삭제 API -                  | DELETE | /api/basket/remove/{basketNo} | 7월 24일 | 2H           |          |          |                         |                                                 |
-|                 | 상품(Goods-Controller)                 | 상품검색 API -                          | GET    | /api/goods/search             | 7월 19일 | 2H           |          |          |                         |                                                 |
-|                 |                                        | 상품상세조회API -                       | GET    | /api/goods/view               | 7월 19일 | 2H           |          |          |                         |                                                 |
-|                 | 주문(Order-Controller)                 | 주문 API                                | POST   | /api/order/                   | 7월 22일 | 2H           |          |          |                         |                                                 |
-|                 |                                        | 주문조회 API                            | GET    | /api/order/                   | 7월 22일 | 2H           |          |          |                         |                                                 |
-|                 |                                        | 주문취소 API                            | DELETE | /api/order/                   | 7월 22일 | 2H           |          |          |                         |                                                 |
-|                 |                                        | 주문 교환신청 API                       | POST   | /api/order/change             | 7월 23일 | 2H           |          |          |                         |                                                 |
-|                 |                                        | 주문 교환신청내역조회 API               | GET    | /api/order/change             | 7월 23일 | 2H           |          |          |                         |                                                 |
-|                 |                                        | 주문 교환신청 취소 API                  | DELETE | /api/order/change             | 7월 23일 | 2H           |          |          |                         |                                                 |
-| 관리자 시나리오 | 관리자 상품 관리(Admin-Controller)     | 관리자 상품등록 API -                   | POST   | /api/admin/goods              | 7월 19일 | 2H           |          |          |                         |                                                 |
-|                 |                                        | 관리자 상품조회 API -                   | GET    | /api/admin/goodslist          | 7월 19일 | 2H           |          |          |                         |                                                 |
-|                 |                                        | 관리자 상품수정 API -                   | PUT    | /api/admin/goods              | 7월 19일 | 2H           |          |          |                         |                                                 |
-|                 |                                        | 관리자 상품삭제 API -                   | DELETE | /api/admin/goods              | 7월 19일 | 2H           |          |          |                         |                                                 |
-|                 | 보류- 상품등록시 함께?                 | 관리자 상품이미지등록 API               | POST   | /api/admin/goods/image        | 7월 22일 | 2H           |          |          |                         |                                                 |
-|                 |                                        | 관리자 상품이미지수정 API               | PUT    | /api/admin/goods/image        | 7월 22일 | 2H           |          |          |                         |                                                 |
-|                 |                                        | 관리자 상품이미지삭제 API               | DELETE | /api/admin/goods/image        | 7월 22일 | 2H           |          |          |                         |                                                 |
-|                 |                                        | 관리자 상품상세옵션 등록 API            | POST   | /api/admin/goods/option       | 7월 22일 | 2H           |          |          |                         |                                                 |
-|                 |                                        | 관리자 상품상세옵션 수정 API            | PUT    | /api/admin/goods/option       | 7월 22일 | 2H           |          |          |                         |                                                 |
-|                 |                                        | 관리자 상품상세옵션 삭제 API            | DELETE | /api/admin/goods/option       | 7월 22일 | 2H           |          |          |                         |                                                 |
-|                 | 관리자 카테고리 관리(Admin-Controller) | 관리자 1차 카테고리 등록 API (완)       | POST   | /api/admin/bigcategory        | 7월 17일 | 1H           | 7월 17일 | 1.5H     | [링크](#7-관리자-1차-카테고리-등록-API)                         | mapper id duplicate 문제 해결                   |
-|                 |                                        | 관리자 1차 카테고리 수정 API (완)       | PUT    | /api/admin/bigcategory        | 7월 17일 | 0.5H         | 7월 17일 | 0.5H     | [링크](#8-관리자-1차-카테고리-수정-API)                        |                                                 |
-|                 |                                        | 관리자 1차 카테고리 삭제 API (완)\_     | DELETE | /api/admin/bigcategory        | 7월 17일 | 1H           | 7월 17일 | 2H       |  [링크](#9-관리자-1차-카테고리-삭제-API)                       | 2차카테고리 등 외래키 제거에 따른 프로시저 고민 |
-|                 |                                        | 관리자 2차 카테고리 등록 API (완)       | POST   | /api/admin/smallcategory      | 7월 17일 | 0.5H         | 7월 17일 | 0.5H     |  [링크](#10-관리자-2차-카테고리-등록-API)                       | 최대 길이 10 Valid                              |
-|                 |                                        | 관리자 2차 카테고리 수정 API (완)       | PUT    | /api/admin/smallcategory      | 7월 17일 | 0.5H         | 7월 17일 | 0.5H     |  [링크](#11-관리자-2차-카테고리-수정-API)                       |                                                 |
-|                 |                                        | 관리자 2차 카테고리 삭제 API (완)       | DELETE | /api/admin/smallcategory      | 7월 18일 | 0.6H         | 7월 18일 | 0.5H     |  [링크](#12-관리자-2차-카테고리-삭제-API)                       |                                                 |
-|                 |                                        | 관리자 카테고리 목록 조회 API (완)      | GET    | /api/admin/category/list      | 7월 18일 | 2H           | 7월 18일 | 1H       |    [링크](#13-관리자-카테고리-목록-조회-API)                     |                                                 |
-|                 | 관리자 주문 관리(Admin-Controller)     | 관리자 주문 내역조회 API                | GET    | /api/admin/orderlist          | 7월 23일 | 2H           |          |          |                         |                                                 |
-|                 |                                        | 관리자 주문취소 내역조회 API            | GET    | /api/admin/ordercancellist    | 7월 23일 | 2H           |          |          |                         |                                                 |
-|                 | 괸리자 회원 관리(Admin-Controller)     | 관리자 회원 정보 조회 API               | GET    | /api/admin/member             | 7월 24일 | 2H           |          |          |                         |                                                 |
-|                 |                                        | 관리자 회원 정보 삭제 API               | DELETE | /api/admin/member             | 7월 24일 | 2H           |          |          |                         |                                                 |
-|                 | 관리자 진열 관리(Admin-Controller)     | 관리자 진열 카테고리(기본정보) 등록 API | POST   | /api/admin/displaycategory    | 7월 24일 | 2H           |          |          |                         |                                                 |
-|                 |                                        | 관리자 진열 카테고리(기본정보) 조회 API | GET    | /api/admin/displaycategory    | 7월 24일 | 2H           |          |          |                         |                                                 |
-|                 |                                        | 관리자 진열 카테고리(기본정보) 수정 API | PUT    | /api/admin/displaycategory    | 7월 24일 | 2H           |          |          |                         |                                                 |
-|                 |                                        | 관리자 진열 카테고리(기본정보) 삭제 API | DELETE | /api/admin/displaycategory    | 7월 25일 | 2H           |          |          |                         |                                                 |
-|                 |                                        | 관리자 상품 메인진열 등록 API           | POST   | /api/admin/maindisplay        | 7월 25일 | 2H           |          |          |                         |                                                 |
-|                 |                                        | 관리자 상품 메인진열 조회 API           | GET    | /api/admin/maindisplay        | 7월 25일 | 2H           |          |          |                         |                                                 |
-|                 |                                        | 관리자 상품 메인진열 삭제 API           | DELETE | /api/admin/maindisplay        | 7월 25일 | 2H           |          |          |                         |                                                 |
-|                 | 관리자 이용약관 관리                   | 이용약관 등록 API                       | POST   | /api/admin/terms              | !        | 2H           |          |          |                         |                                                 |
-|                 |                                        | 이용약관 조회 API                       | GET    | /api/admin/terms              | !        | 2H           |          |          |                         |                                                 |
-|                 |                                        | 이용약관 삭제 API                       | DELETE | /api/admin/terms              | !        | 2H           |          |          |                         |                                                 |
-|**********|*****************|*********************|*************|********|****|*********|******|***********|****************|*********************************|
+| ﻿시나리오             | 분류                                   | API                                        | 방식                       | URL                           | 예상일정 | 예상소요시간       | 개발일정     | 개발시간               | 코드 링크                                 | 비고                                                               |
+|----------------------|----------------------------------------|--------------------------------------------|----------------------------|-------------------------------|----------|--------------------|--------------|------------------------|-------------------------------------------|--------------------------------------------------------------------|
+| 사용자 시나리오      | 회원계정(Customer-Controller)          | 회원가입 API (완)                          | POST                       | /api/customer/account         | 7월 16일 | 2H                 | 7월 16일     | 1.5H                   | [링크](#1-회원가입-API)                   |                                                                    |
+|                      |                                        | 회원정보수정 API (완)                      | PUT                        | /api/customer/account         | 7월 16일 | 2H                 | 7월 16일     | 1H                     | [링크](#2-회원정보수정-API)               |                                                                    |
+|                      |                                        | 회원비밀번호 수정 API (완)                 | PUT                        | /api/customer/account/pw      | 7월 16일 | 1H                 | 7월 16일     | 1H                     | [링크](#3-회원비밀번호-수정-API)          |                                                                    |
+|                      |                                        | 회원탈퇴 API (완)                          | DELETE                     | /api/customer/account         | 7월 16일 | 2H                 | 7월 16일     | 1H                     | [링크](#4-회원탈퇴-API)                   |                                                                    |
+|                      |                                        | 로그인 API -(완)                           | POST                       | /api/customer/auth            | 7월 16일 | 2H                 | 7월 16일     | 1H                     | [링크](#5-로그인-API)                     |                                                                    |
+|                      |                                        | 아이디 중복확인 API (완)                   | GET                        | /api/customer/checkid         | 7월 16일 | 1H                 | 7월 16일     | 0.5H                   | [링크](#6-아이디-중복확인-API)            |                                                                    |
+|                      |                                        | 회원 이용약관 등록 API                     | POST                       | /api/customer/terms           | !        | 2H                 |              |                        |                                           |                                                                    |
+|                      |                                        | 회원 이용약관 조회 API                     | GET                        | /api/customer/terms           | !        | 2H                 |              |                        |                                           |                                                                    |
+|                      |                                        | 회원 이용약관 삭제 API                     | DELETE                     | /api/customer/terms           | !        | 2H                 |              |                        |                                           |                                                                    |
+|                      |                                        |                                            |                            |                               |          | 2H                 |              |                        |                                           |                                                                    |
+|                      | 장바구니(Basket-Controller)            | 장바구니추가 API -                         | POST                       | /api/basket/add/              | 7월 23일 | 2H                 |              |                        |                                           |                                                                    |
+|                      |                                        | 장바구니조회 API -                         | GET                        | /api/basket/list              | 7월 23일 | 2H                 |              |                        |                                           |                                                                    |
+|                      |                                        | 장바구니수정 API -                         | PUT                        | /api/basket/modify            | 7월 24일 | 2H                 |              |                        |                                           |                                                                    |
+|                      |                                        | 장바구니상품삭제 API -                     | DELETE                     | /api/basket/remove/{basketNo} | 7월 24일 | 2H                 |              |                        |                                           |                                                                    |
+|                      | 상품(Goods-Controller)                 | 상품검색 API -                             | GET                        | /api/goods/search             | 7월 19일 | 2H                 |              |                        |                                           |                                                                    |
+|                      |                                        | 상품상세조회API -                          | GET                        | /api/goods/view               | 7월 19일 | 2H                 |              |                        |                                           |                                                                    |
+|                      | 주문(Order-Controller)                 | 주문 API                                   | POST                       | /api/order/                   | 7월 22일 | 2H                 |              |                        |                                           |                                                                    |
+|                      |                                        | 주문조회 API                               | GET                        | /api/order/                   | 7월 22일 | 2H                 |              |                        |                                           |                                                                    |
+|                      |                                        | 주문취소 API                               | DELETE                     | /api/order/                   | 7월 22일 | 2H                 |              |                        |                                           |                                                                    |
+|                      |                                        | 주문 교환신청 API                          | POST                       | /api/order/change             | 7월 23일 | 2H                 |              |                        |                                           |                                                                    |
+|                      |                                        | 주문 교환신청내역조회 API                  | GET                        | /api/order/change             | 7월 23일 | 2H                 |              |                        |                                           |                                                                    |
+|                      |                                        | 주문 교환신청 취소 API                     | DELETE                     | /api/order/change             | 7월 23일 | 2H                 |              |                        |                                           |                                                                    |
+| 관리자 시나리오      | 관리자 상품 관리(Admin-Controller)     | 관리자 상품등록 API -                      | POST                       | /api/admin/goods              | 7월 19일 | 2H                 |              |                        |                                           |                                                                    |
+|                      |                                        | 관리자 상품조회 API -                      | GET                        | /api/admin/goodslist          | 7월 19일 | 2H                 |              |                        |                                           |                                                                    |
+|                      |                                        | 관리자 상품수정 API -                      | PUT                        | /api/admin/goods              | 7월 19일 | 2H                 |              |                        |                                           |                                                                    |
+|                      |                                        | 관리자 상품삭제 API -                      | DELETE                     | /api/admin/goods              | 7월 19일 | 2H                 |              |                        |                                           |                                                                    |
+|                      | 보류- 상품등록시 함께?                 | 관리자 상품이미지등록 API                  | POST                       | /api/admin/goods/image        | 7월 22일 | 2H                 |              |                        |                                           |                                                                    |
+|                      |                                        | 관리자 상품이미지수정 API                  | PUT                        | /api/admin/goods/image        | 7월 22일 | 2H                 |              |                        |                                           |                                                                    |
+|                      |                                        | 관리자 상품이미지삭제 API                  | DELETE                     | /api/admin/goods/image        | 7월 22일 | 2H                 |              |                        |                                           |                                                                    |
+|                      |                                        | 관리자 상품상세옵션 등록 API               | POST                       | /api/admin/goods/option       | 7월 22일 | 2H                 |              |                        |                                           |                                                                    |
+|                      |                                        | 관리자 상품상세옵션 수정 API               | PUT                        | /api/admin/goods/option       | 7월 22일 | 2H                 |              |                        |                                           |                                                                    |
+|                      |                                        | 관리자 상품상세옵션 삭제 API               | DELETE                     | /api/admin/goods/option       | 7월 22일 | 2H                 |              |                        |                                           |                                                                    |
+|                      | 관리자 카테고리 관리(Admin-Controller) | 관리자 1차 카테고리 등록 API (완)          | POST                       | /api/admin/bigcategory        | 7월 17일 | 1H                 | 7월 17일     | 1.5H                   | [링크](#7-관리자-1차-카테고리-등록-API)   | mapper id duplicate 문제 해결                                      |
+|                      |                                        | 관리자 1차 카테고리 수정 API (완)          | PUT                        | /api/admin/bigcategory        | 7월 17일 | 0.5H               | 7월 17일     | 0.5H                   | [링크](#8-관리자-1차-카테고리-수정-API)   |                                                                    |
+|                      |                                        | 관리자 1차 카테고리 삭제 API (완)\_        | DELETE                     | /api/admin/bigcategory        | 7월 17일 | 1H                 | 7월 17일     | 2H                     | [링크](#9-관리자-1차-카테고리-삭제-API)   | 2차카테고리 등 외래키 제거에 따른 프로시저 고민                    |
+|                      |                                        | 관리자 2차 카테고리 등록 API (완)          | POST                       | /api/admin/smallcategory      | 7월 17일 | 0.5H               | 7월 17일     | 0.5H                   | [링크](#10-관리자-2차-카테고리-등록-API)  | 최대 길이 10 Valid                                                 |
+|                      |                                        | 관리자 2차 카테고리 수정 API (완)          | PUT                        | /api/admin/smallcategory      | 7월 17일 | 0.5H               | 7월 17일     | 0.5H                   | [링크](#11-관리자-2차-카테고리-수정-API)  |                                                                    |
+|                      |                                        | 관리자 2차 카테고리 삭제 API (완)          | DELETE                     | /api/admin/smallcategory      | 7월 18일 | 0.6H               | 7월 18일     | 0.5H                   | [링크](#12-관리자-2차-카테고리-삭제-API)  |                                                                    |
+|                      |                                        | 관리자 카테고리 목록 조회 API (완)         | GET                        | /api/admin/category/list      | 7월 18일 | 2H                 | 7월 18일     | 1H                     | [링크](#13-관리자-카테고리-목록-조회-API) |                                                                    |
+|                      | 관리자 주문 관리(Admin-Controller)     | 관리자 주문 내역조회 API                   | GET                        | /api/admin/orderlist          | 7월 23일 | 2H                 |              |                        |                                           |                                                                    |
+|                      |                                        | 관리자 주문취소 내역조회 API               | GET                        | /api/admin/ordercancellist    | 7월 23일 | 2H                 |              |                        |                                           |                                                                    |
+|                      | 괸리자 회원 관리(Admin-Controller)     | 관리자 회원 정보 조회 API                  | GET                        | /api/admin/member             | 7월 24일 | 2H                 |              |                        |                                           |                                                                    |
+|                      |                                        | 관리자 회원 정보 삭제 API                  | DELETE                     | /api/admin/member             | 7월 24일 | 2H                 |              |                        |                                           |                                                                    |
+|                      | 관리자 진열 관리(Admin-Controller)     | 관리자 진열 카테고리(기본정보) 등록 API    | POST                       | /api/admin/displaycategory    | 7월 24일 | 2H                 |              |                        |                                           |                                                                    |
+|                      |                                        | 관리자 진열 카테고리(기본정보) 조회 API    | GET                        | /api/admin/displaycategory    | 7월 24일 | 2H                 |              |                        |                                           |                                                                    |
+|                      |                                        | 관리자 진열 카테고리(기본정보) 수정 API    | PUT                        | /api/admin/displaycategory    | 7월 24일 | 2H                 |              |                        |                                           |                                                                    |
+|                      |                                        | 관리자 진열 카테고리(기본정보) 삭제 API    | DELETE                     | /api/admin/displaycategory    | 7월 25일 | 2H                 |              |                        |                                           |                                                                    |
+|                      |                                        | 관리자 상품 메인진열 등록 API              | POST                       | /api/admin/maindisplay        | 7월 25일 | 2H                 |              |                        |                                           |                                                                    |
+|                      |                                        | 관리자 상품 메인진열 조회 API              | GET                        | /api/admin/maindisplay        | 7월 25일 | 2H                 |              |                        |                                           |                                                                    |
+|                      |                                        | 관리자 상품 메인진열 삭제 API              | DELETE                     | /api/admin/maindisplay        | 7월 25일 | 2H                 |              |                        |                                           |                                                                    |
+|                      | 관리자 이용약관 관리                   | 이용약관 등록 API                          | POST                       | /api/admin/terms              | !        | 2H                 |              |                        |                                           |                                                                    |
+|                      |                                        | 이용약관 조회 API                          | GET                        | /api/admin/terms              | !        | 2H                 |              |                        |                                           |                                                                    |
+|                      |                                        | 이용약관 삭제 API                          | DELETE                     | /api/admin/terms              | !        | 2H                 |              |                        |                                           |                                                                    |
+| \*\*\*\*\*\*\*\*\*\* | \*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*     | \*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\* | \*\*\*\*\*\*\*\*\*\*\*\*\* | \*\*\*\*\*\*\*\*              | \*\*\*\* | \*\*\*\*\*\*\*\*\* | \*\*\*\*\*\* | \*\*\*\*\*\*\*\*\*\*\* | \*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*          | \*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\* |
+
 ---
 
 <API 작업 결과 - API 별>
@@ -85,7 +92,8 @@
 회원계정 (Customer-Controller) API List
 =======================================
 
-## 1 회원가입 API
+1 회원가입 API
+--------------
 
 ### (/api/customer/account)
 
@@ -227,9 +235,10 @@
 
 ---
 
-## 2 회원정보수정 API
-### (/api/customer/account)
+2 회원정보수정 API
+------------------
 
+### (/api/customer/account)
 
 #### ■ request: put
 
@@ -404,9 +413,10 @@
 
 ---
 
-## 3 회원비밀번호 수정 API 
-### (/api/customer/account/pw)
+3 회원비밀번호 수정 API
+-----------------------
 
+### (/api/customer/account/pw)
 
 #### ■ request: put
 
@@ -467,77 +477,78 @@
 
 ```java
 /**
-	 * 회원정보 수정(pw)을 테스트 하는 메소드 (실패케이스 - 기존 비밀번호가 아닌경우)
-	 * @throws Exception 예외
-	 */
-	@Test
-	public void j_testModifyAccountPw_Fail()  throws Exception{
-		a_testJoinSuccess(); // 선행작업: 회원가입
+     * 회원정보 수정(pw)을 테스트 하는 메소드 (실패케이스 - 기존 비밀번호가 아닌경우)
+     * @throws Exception 예외
+     */
+    @Test
+    public void j_testModifyAccountPw_Fail()  throws Exception{
+        a_testJoinSuccess(); // 선행작업: 회원가입
 
-		MemberVo vo = new MemberVo();
-		// 수정할 회원번호
-		vo.setNo(customerDao.getCurrentInsertNo()); // 회원가입한 회원번호를 가져올 필요성 !!!
-		vo.setNo(1L);
+        MemberVo vo = new MemberVo();
+        // 수정할 회원번호
+        vo.setNo(customerDao.getCurrentInsertNo()); // 회원가입한 회원번호를 가져올 필요성 !!!
+        vo.setNo(1L);
 
-		vo.setPassword("1233424"); // 비번 : 1234
-		vo.setNewPw("12345");
-		vo.setConfirmPw("12345");
+        vo.setPassword("1233424"); // 비번 : 1234
+        vo.setNewPw("12345");
+        vo.setConfirmPw("12345");
 
-		ResultActions resultActions =
-				mockMvc
-				.perform(put("/api/customer/account/pw").contentType(MediaType.APPLICATION_JSON).content(new Gson().toJson(vo)));
-
-
-				resultActions
-				.andExpect(status().isOk())
-				.andDo(print())
-				.andExpect(jsonPath("$.result", is("fail")))
-				.andExpect(jsonPath("$.message", is("회원비번수정 실패")))
-				.andExpect(jsonPath("$.data", not(is(1))))
-				;
-
-	}
-
-	/**
-	 * 회원정보 수정(pw)을 테스트 하는 메소드 (성공케이스)
-	 * @throws Exception 예외
-	 */
-	@Test
-	public void k_testModifyAccountPw_Success()  throws Exception{
-		a_testJoinSuccess(); // 선행작업: 회원가입
-
-		MemberVo vo = new MemberVo();
+        ResultActions resultActions =
+                mockMvc
+                .perform(put("/api/customer/account/pw").contentType(MediaType.APPLICATION_JSON).content(new Gson().toJson(vo)));
 
 
-		// 수정할 회원번호
-		vo.setNo(customerDao.getCurrentInsertNo()); // 회원가입한 회원번호를 가져올 필요성 !!!
-		//vo.setNo(1L);
+                resultActions
+                .andExpect(status().isOk())
+                .andDo(print())
+                .andExpect(jsonPath("$.result", is("fail")))
+                .andExpect(jsonPath("$.message", is("회원비번수정 실패")))
+                .andExpect(jsonPath("$.data", not(is(1))))
+                ;
 
-		vo.setPassword("1234");
-		vo.setNewPw("12345");
-		vo.setConfirmPw("12345");
+    }
 
-		ResultActions resultActions =
-				mockMvc
-				.perform(put("/api/customer/account/pw").contentType(MediaType.APPLICATION_JSON).content(new Gson().toJson(vo)));
+    /**
+     * 회원정보 수정(pw)을 테스트 하는 메소드 (성공케이스)
+     * @throws Exception 예외
+     */
+    @Test
+    public void k_testModifyAccountPw_Success()  throws Exception{
+        a_testJoinSuccess(); // 선행작업: 회원가입
+
+        MemberVo vo = new MemberVo();
 
 
-				resultActions
-				.andExpect(status().isOk())
-				.andDo(print())
-				.andExpect(jsonPath("$.result", is("success")))
-				.andExpect(jsonPath("$.message", is("회원비번수정 완료")))
-				.andExpect(jsonPath("$.data", is(1)))
-				;
+        // 수정할 회원번호
+        vo.setNo(customerDao.getCurrentInsertNo()); // 회원가입한 회원번호를 가져올 필요성 !!!
+        //vo.setNo(1L);
 
-	}
+        vo.setPassword("1234");
+        vo.setNewPw("12345");
+        vo.setConfirmPw("12345");
+
+        ResultActions resultActions =
+                mockMvc
+                .perform(put("/api/customer/account/pw").contentType(MediaType.APPLICATION_JSON).content(new Gson().toJson(vo)));
+
+
+                resultActions
+                .andExpect(status().isOk())
+                .andDo(print())
+                .andExpect(jsonPath("$.result", is("success")))
+                .andExpect(jsonPath("$.message", is("회원비번수정 완료")))
+                .andExpect(jsonPath("$.data", is(1)))
+                ;
+
+    }
 ```
 
 ---
 
-## 4 회원탈퇴 API 
-### (/api/customer/account)
+4 회원탈퇴 API
+--------------
 
+### (/api/customer/account)
 
 #### ■ request: delete
 
@@ -634,9 +645,10 @@
 
 ---
 
-## 5 로그인 API 
-### (/api/customer/auth)
+5 로그인 API
+------------
 
+### (/api/customer/auth)
 
 #### ■ request: post
 
@@ -691,86 +703,89 @@
 
 ```java
 
-	/**
-	 * 로그인 인증처리 테스트 (실패케이스1- 비밀번호 오류)
-	 * @throws Exception 예외
-	 */
-	@Test
-	public void c_testCheckAuthFailPw() throws Exception{
-		a_testJoinSuccess(); // 선행작업: 회원가입
+    /**
+     * 로그인 인증처리 테스트 (실패케이스1- 비밀번호 오류)
+     * @throws Exception 예외
+     */
+    @Test
+    public void c_testCheckAuthFailPw() throws Exception{
+        a_testJoinSuccess(); // 선행작업: 회원가입
 
-		MemberVo vo = new MemberVo();
+        MemberVo vo = new MemberVo();
 
-		vo.setId("skok1025");  // 사용자 입력
-		vo.setPassword("123");
+        vo.setId("skok1025");  // 사용자 입력
+        vo.setPassword("123");
 
-		ResultActions resultActions =
-				mockMvc
-				.perform(post("/api/customer/auth").contentType(MediaType.APPLICATION_JSON).content(new Gson().toJson(vo)));
-
-
-		resultActions
-		.andExpect(status().isOk())
-		.andDo(print())
-		.andExpect(jsonPath("$.result", is("fail")))
-		;		
-	}
-
-	/**
-	 * 로그인 인증처리 테스트 (실패케이스2- 존재하지 않는 아이디)
-	 * @throws Exception 예외
-	 */
-	@Test
-	public void c_testCheckAuthFailId() throws Exception{
-		a_testJoinSuccess(); // 선행작업: 회원가입
-
-		MemberVo vo = new MemberVo();
-		vo.setId("skok102");  // 사용자 입력
-		vo.setPassword("123");
-
-		ResultActions resultActions =
-				mockMvc
-				.perform(post("/api/customer/auth").contentType(MediaType.APPLICATION_JSON).content(new Gson().toJson(vo)));
+        ResultActions resultActions =
+                mockMvc
+                .perform(post("/api/customer/auth").contentType(MediaType.APPLICATION_JSON).content(new Gson().toJson(vo)));
 
 
-		resultActions
-		.andExpect(status().isOk())
-		.andDo(print())
-		.andExpect(jsonPath("$.result", is("fail")))
-		;		
-	}
+        resultActions
+        .andExpect(status().isOk())
+        .andDo(print())
+        .andExpect(jsonPath("$.result", is("fail")))
+        ;       
+    }
 
-	/**
-	 * 로그인 인증처리 테스트 (성공케이스)
-	 * @throws Exception 예외
-	 */
-	@Test
-	public void d_testCheckAuthSuccess() throws Exception{
-		a_testJoinSuccess(); // 선행작업: 회원가입
+    /**
+     * 로그인 인증처리 테스트 (실패케이스2- 존재하지 않는 아이디)
+     * @throws Exception 예외
+     */
+    @Test
+    public void c_testCheckAuthFailId() throws Exception{
+        a_testJoinSuccess(); // 선행작업: 회원가입
 
-		MemberVo vo = new MemberVo();
-		vo.setId("skok1025");  // 사용자 입력
-		vo.setPassword("1234");
+        MemberVo vo = new MemberVo();
+        vo.setId("skok102");  // 사용자 입력
+        vo.setPassword("123");
 
-		ResultActions resultActions =
-				mockMvc
-				.perform(post("/api/customer/auth").contentType(MediaType.APPLICATION_JSON).content(new Gson().toJson(vo)));
+        ResultActions resultActions =
+                mockMvc
+                .perform(post("/api/customer/auth").contentType(MediaType.APPLICATION_JSON).content(new Gson().toJson(vo)));
 
 
-				resultActions
-				.andExpect(status().isOk())
-				.andDo(print())
-				.andExpect(jsonPath("$.result", is("success")))
-				.andExpect(jsonPath("$.data.id", is(vo.getId())))
-				;		
-	}
+        resultActions
+        .andExpect(status().isOk())
+        .andDo(print())
+        .andExpect(jsonPath("$.result", is("fail")))
+        ;       
+    }
+
+    /**
+     * 로그인 인증처리 테스트 (성공케이스)
+     * @throws Exception 예외
+     */
+    @Test
+    public void d_testCheckAuthSuccess() throws Exception{
+        a_testJoinSuccess(); // 선행작업: 회원가입
+
+        MemberVo vo = new MemberVo();
+        vo.setId("skok1025");  // 사용자 입력
+        vo.setPassword("1234");
+
+        ResultActions resultActions =
+                mockMvc
+                .perform(post("/api/customer/auth").contentType(MediaType.APPLICATION_JSON).content(new Gson().toJson(vo)));
+
+
+                resultActions
+                .andExpect(status().isOk())
+                .andDo(print())
+                .andExpect(jsonPath("$.result", is("success")))
+                .andExpect(jsonPath("$.data.id", is(vo.getId())))
+                ;       
+    }
 ```
 
 ---
 
-## 6 아이디 중복확인 API 
+6 아이디 중복확인 API
+---------------------
+
 ### (/api/customer/checkId)
--------------------------------------------
+
+---
 
 #### ■ request: get
 
@@ -811,41 +826,41 @@ public ResponseEntity<JSONResult> CheckId(String id) {
 
 ```java
 /**
-	 * 존재하는 아이디('skok1025')의 아이디(사용불가)를 체크하는 테스트
-	 * @throws Exception 예외
-	 */
-	@Test
-	public void e_testCheckExistingId() throws Exception {
-		a_testJoinSuccess(); // 선행작업: 회원가입
+     * 존재하는 아이디('skok1025')의 아이디(사용불가)를 체크하는 테스트
+     * @throws Exception 예외
+     */
+    @Test
+    public void e_testCheckExistingId() throws Exception {
+        a_testJoinSuccess(); // 선행작업: 회원가입
 
-		ResultActions resultActions =
-		mockMvc
-		.perform(get("/api/customer/checkId?id={id}","skok1025")).andExpect(status().isOk());
+        ResultActions resultActions =
+        mockMvc
+        .perform(get("/api/customer/checkId?id={id}","skok1025")).andExpect(status().isOk());
 
-		resultActions
-		.andDo(print())
-		.andExpect(jsonPath("$.result", is("fail")))
-		.andExpect(jsonPath("$.data", not(is(0))));
-	}
+        resultActions
+        .andDo(print())
+        .andExpect(jsonPath("$.result", is("fail")))
+        .andExpect(jsonPath("$.data", not(is(0))));
+    }
 
-	/**
-	 * 존재하지 않는 아이디('test')의 아이디(사용가능)를 체크하는 테스트
-	 * @throws Exception 예외
-	 */
-	@Test
-	public void f_testCheckNotExistingId() throws Exception {
-		a_testJoinSuccess(); // 선행작업: 회원가입 skok1025
+    /**
+     * 존재하지 않는 아이디('test')의 아이디(사용가능)를 체크하는 테스트
+     * @throws Exception 예외
+     */
+    @Test
+    public void f_testCheckNotExistingId() throws Exception {
+        a_testJoinSuccess(); // 선행작업: 회원가입 skok1025
 
-		ResultActions resultActions =
-		mockMvc
-		.perform(get("/api/customer/checkId?id={id}","test")).andExpect(status().isOk());
+        ResultActions resultActions =
+        mockMvc
+        .perform(get("/api/customer/checkId?id={id}","test")).andExpect(status().isOk());
 
-		resultActions
-		.andExpect(status().isOk())
-		.andDo(print())
-		.andExpect(jsonPath("$.result", is("success")))
-		.andExpect(jsonPath("$.data", is(0)));
-	}
+        resultActions
+        .andExpect(status().isOk())
+        .andDo(print())
+        .andExpect(jsonPath("$.result", is("success")))
+        .andExpect(jsonPath("$.data", is(0)));
+    }
 
 ```
 
@@ -854,9 +869,12 @@ public ResponseEntity<JSONResult> CheckId(String id) {
 관리자 카테고리 관리 (Admin-Controller) API List
 ================================================
 
-## 7 관리자 1차 카테고리 등록 API 
+7 관리자 1차 카테고리 등록 API
+------------------------------
+
 ### (/api/admin/bigcategory)
------------------------------------------------------
+
+---
 
 #### ■ request: post
 
@@ -905,54 +923,57 @@ public ResponseEntity<JSONResult> CheckId(String id) {
 
 ```java
 /**
-	 * 관리자가 1차 카테고리 (상의)를 등록하는 테스트메소드 (성공케이스)
-	 * @throws Exception 예외
-	 */
-	@Test
-	public void testAddBigCategory_Success() throws Exception{
+     * 관리자가 1차 카테고리 (상의)를 등록하는 테스트메소드 (성공케이스)
+     * @throws Exception 예외
+     */
+    @Test
+    public void testAddBigCategory_Success() throws Exception{
 
-		BigCategoryVo vo = new BigCategoryVo();
-		vo.setName("지금넣은거");
+        BigCategoryVo vo = new BigCategoryVo();
+        vo.setName("지금넣은거");
 
-		ResultActions resultActions =
-				mockMvc
-				.perform(post("/api/admin/bigcategory").contentType(MediaType.APPLICATION_JSON).content(new Gson().toJson(vo)));
+        ResultActions resultActions =
+                mockMvc
+                .perform(post("/api/admin/bigcategory").contentType(MediaType.APPLICATION_JSON).content(new Gson().toJson(vo)));
 
-		resultActions
-		.andExpect(status().isCreated())
-		.andDo(print())
-		.andExpect(jsonPath("$.result", is("success")))
-		//.andExpect(jsonPath("$.data", is(1)))
-		;
-	}
+        resultActions
+        .andExpect(status().isCreated())
+        .andDo(print())
+        .andExpect(jsonPath("$.result", is("success")))
+        //.andExpect(jsonPath("$.data", is(1)))
+        ;
+    }
 
-	/**
-	 * 관리자가 1차 카테고리 (아름다운상의꼼데가르송)를 등록하는 테스트메소드 (실패케이스 - 카테고리명 10자 이상)
-	 * @throws Exception 예외
-	 */
-	@Test
-	public void testAddBigCategory_Fail() throws Exception{
-		BigCategoryVo vo = new BigCategoryVo();
-		vo.setName("아름다운상의꼼데가르송");
+    /**
+     * 관리자가 1차 카테고리 (아름다운상의꼼데가르송)를 등록하는 테스트메소드 (실패케이스 - 카테고리명 10자 이상)
+     * @throws Exception 예외
+     */
+    @Test
+    public void testAddBigCategory_Fail() throws Exception{
+        BigCategoryVo vo = new BigCategoryVo();
+        vo.setName("아름다운상의꼼데가르송");
 
-		ResultActions resultActions =
-				mockMvc
-				.perform(post("/api/admin/bigcategory").contentType(MediaType.APPLICATION_JSON).content(new Gson().toJson(vo)));
+        ResultActions resultActions =
+                mockMvc
+                .perform(post("/api/admin/bigcategory").contentType(MediaType.APPLICATION_JSON).content(new Gson().toJson(vo)));
 
-		resultActions
-		.andExpect(status().isBadRequest())
-		.andDo(print())
-		.andExpect(jsonPath("$.result", is("fail")))
-		//.andExpect(jsonPath("$.data", is(1)))
-		;
-	}
+        resultActions
+        .andExpect(status().isBadRequest())
+        .andDo(print())
+        .andExpect(jsonPath("$.result", is("fail")))
+        //.andExpect(jsonPath("$.data", is(1)))
+        ;
+    }
 ```
 
 ---
 
-## 8 관리자 1차 카테고리 수정 API 
+8 관리자 1차 카테고리 수정 API
+------------------------------
+
 ### (/api/admin/bigcategory)
------------------------------------------------------
+
+---
 
 #### ■ request: put
 
@@ -997,85 +1018,88 @@ public ResponseEntity<JSONResult> CheckId(String id) {
 
 ```java
 /**
-	 * 관리자가 1차 카테고리 (상의 -> 윗옷) 으로 수정하는 테스트 메소드 (성공케이스)
-	 * @throws Exception
-	 */
-	@Test
-	public void testModifyBigCategory_Success() throws Exception{
-		testAddBigCategory("상의"); // 선행작업 : 1차 카테고리 등록 (상의)
+     * 관리자가 1차 카테고리 (상의 -> 윗옷) 으로 수정하는 테스트 메소드 (성공케이스)
+     * @throws Exception
+     */
+    @Test
+    public void testModifyBigCategory_Success() throws Exception{
+        testAddBigCategory("상의"); // 선행작업 : 1차 카테고리 등록 (상의)
 
-		BigCategoryVo vo = new BigCategoryVo();
-		vo.setNo(adminDao.getCurrentInsertBigCategoryNo());
-		vo.setName("윗옷");
+        BigCategoryVo vo = new BigCategoryVo();
+        vo.setNo(adminDao.getCurrentInsertBigCategoryNo());
+        vo.setName("윗옷");
 
-		ResultActions resultActions =
-				mockMvc
-				.perform(put("/api/admin/bigcategory").contentType(MediaType.APPLICATION_JSON).content(new Gson().toJson(vo)));
+        ResultActions resultActions =
+                mockMvc
+                .perform(put("/api/admin/bigcategory").contentType(MediaType.APPLICATION_JSON).content(new Gson().toJson(vo)));
 
-		resultActions
-		.andExpect(status().isOk())
-		.andDo(print())
-		.andExpect(jsonPath("$.result", is("success")))
-		//.andExpect(jsonPath("$.data", is(1)))
-		;
-	}
+        resultActions
+        .andExpect(status().isOk())
+        .andDo(print())
+        .andExpect(jsonPath("$.result", is("success")))
+        //.andExpect(jsonPath("$.data", is(1)))
+        ;
+    }
 
-	/**
-	 * 관리자가 1차 카테고리 (상의 -> 아름다운상의꼼데가르송) 으로 수정하는 테스트 메소드
-	 * (실패케이스1 - 카테고리명 10자 이상)
-	 * @throws Exception 예외
-	 */
-	@Test
-	public void testModifyBigCategory_Fail1() throws Exception{
-		testAddBigCategory("상의"); // 선행작업 : 1차 카테고리 등록 (상의)
+    /**
+     * 관리자가 1차 카테고리 (상의 -> 아름다운상의꼼데가르송) 으로 수정하는 테스트 메소드
+     * (실패케이스1 - 카테고리명 10자 이상)
+     * @throws Exception 예외
+     */
+    @Test
+    public void testModifyBigCategory_Fail1() throws Exception{
+        testAddBigCategory("상의"); // 선행작업 : 1차 카테고리 등록 (상의)
 
-		BigCategoryVo vo = new BigCategoryVo();
-		vo.setNo(adminDao.getCurrentInsertBigCategoryNo());
-		vo.setName("아름다운상의꼼데가르송");
+        BigCategoryVo vo = new BigCategoryVo();
+        vo.setNo(adminDao.getCurrentInsertBigCategoryNo());
+        vo.setName("아름다운상의꼼데가르송");
 
-		ResultActions resultActions =
-				mockMvc
-				.perform(put("/api/admin/bigcategory").contentType(MediaType.APPLICATION_JSON).content(new Gson().toJson(vo)));
+        ResultActions resultActions =
+                mockMvc
+                .perform(put("/api/admin/bigcategory").contentType(MediaType.APPLICATION_JSON).content(new Gson().toJson(vo)));
 
-		resultActions
-		.andExpect(status().isBadRequest())
-		.andDo(print())
-		.andExpect(jsonPath("$.result", is("fail")))
-		//.andExpect(jsonPath("$.data", is(1)))
-		;
-	}
+        resultActions
+        .andExpect(status().isBadRequest())
+        .andDo(print())
+        .andExpect(jsonPath("$.result", is("fail")))
+        //.andExpect(jsonPath("$.data", is(1)))
+        ;
+    }
 
-	/**
-	 * 관리자가 없는 1차 카테고리 번호를 (x -> 윗옷) 으로 수정하는 테스트 메소드
-	 *  (실패케이스2)
-	 * @throws Exception
-	 */
-	@Test
-	public void testModifyBigCategory_Fail2() throws Exception{
-		testAddBigCategory("상의"); // 선행작업 : 1차 카테고리 등록 (상의)
+    /**
+     * 관리자가 없는 1차 카테고리 번호를 (x -> 윗옷) 으로 수정하는 테스트 메소드
+     *  (실패케이스2)
+     * @throws Exception
+     */
+    @Test
+    public void testModifyBigCategory_Fail2() throws Exception{
+        testAddBigCategory("상의"); // 선행작업 : 1차 카테고리 등록 (상의)
 
-		BigCategoryVo vo = new BigCategoryVo();
-		vo.setNo(1000L);// 1000번의 상품번호는 없음
-		vo.setName("윗옷");
+        BigCategoryVo vo = new BigCategoryVo();
+        vo.setNo(1000L);// 1000번의 상품번호는 없음
+        vo.setName("윗옷");
 
-		ResultActions resultActions =
-				mockMvc
-				.perform(put("/api/admin/bigcategory").contentType(MediaType.APPLICATION_JSON).content(new Gson().toJson(vo)));
+        ResultActions resultActions =
+                mockMvc
+                .perform(put("/api/admin/bigcategory").contentType(MediaType.APPLICATION_JSON).content(new Gson().toJson(vo)));
 
-		resultActions
-		.andExpect(status().isOk())
-		.andDo(print())
-		.andExpect(jsonPath("$.result", is("fail")))
-		//.andExpect(jsonPath("$.data", is(1)))
-		;
-	}
+        resultActions
+        .andExpect(status().isOk())
+        .andDo(print())
+        .andExpect(jsonPath("$.result", is("fail")))
+        //.andExpect(jsonPath("$.data", is(1)))
+        ;
+    }
 ```
 
 ---
 
-## 9 관리자 1차 카테고리 삭제 API 
+9 관리자 1차 카테고리 삭제 API
+------------------------------
+
 ### (/api/admin/bigcategory)
------------------------------------------------------
+
+---
 
 #### ■ request: delete
 
@@ -1106,35 +1130,38 @@ public ResponseEntity<JSONResult> CheckId(String id) {
 
 ```java
    /**
-	 * 관리자가 1차 카테고리를 삭제하는 테스트 메소드
-	 * @throws Exception 예외
-	 */
-	@Test
-	public void testRemoveBigCategory() throws Exception{
-		testAddBigCategory("상의"); // 선행작업 : 1차 카테고리 등록 (상의)
+     * 관리자가 1차 카테고리를 삭제하는 테스트 메소드
+     * @throws Exception 예외
+     */
+    @Test
+    public void testRemoveBigCategory() throws Exception{
+        testAddBigCategory("상의"); // 선행작업 : 1차 카테고리 등록 (상의)
 
-		BigCategoryVo vo = new BigCategoryVo();
-		vo.setNo(adminDao.getCurrentInsertBigCategoryNo());
+        BigCategoryVo vo = new BigCategoryVo();
+        vo.setNo(adminDao.getCurrentInsertBigCategoryNo());
 
-		ResultActions resultActions =
-				mockMvc
-				.perform(delete("/api/admin/bigcategory").contentType(MediaType.APPLICATION_JSON).content(new Gson().toJson(vo)));
+        ResultActions resultActions =
+                mockMvc
+                .perform(delete("/api/admin/bigcategory").contentType(MediaType.APPLICATION_JSON).content(new Gson().toJson(vo)));
 
-		resultActions
-		.andDo(print())
-		.andExpect(status().isOk())
-		.andExpect(jsonPath("$.result", is("success")))
-		.andExpect(jsonPath("$.data", is(1)))
-		;
-	}
+        resultActions
+        .andDo(print())
+        .andExpect(status().isOk())
+        .andExpect(jsonPath("$.result", is("success")))
+        .andExpect(jsonPath("$.data", is(1)))
+        ;
+    }
 
 ```
 
 ---
 
-## 10 관리자 2차 카테고리 등록 API 
+10 관리자 2차 카테고리 등록 API
+-------------------------------
+
 ### (/api/admin/smallcategory)
--------------------------------------------------------
+
+---
 
 #### ■ request: post
 
@@ -1186,22 +1213,22 @@ public ResponseEntity<JSONResult> CheckId(String id) {
  */
 @Test
 public void testAddSmallCategory_Success() throws Exception{
-	testAddBigCategory("상의");
+    testAddBigCategory("상의");
 
-	SmallCategoryVo vo = new SmallCategoryVo();
-	vo.setName("반팔");
-	vo.setBigcategoryNo(adminDao.getCurrentInsertBigCategoryNo());
+    SmallCategoryVo vo = new SmallCategoryVo();
+    vo.setName("반팔");
+    vo.setBigcategoryNo(adminDao.getCurrentInsertBigCategoryNo());
 
-	ResultActions resultActions =
-			mockMvc
-			.perform(post("/api/admin/smallcategory").contentType(MediaType.APPLICATION_JSON).content(new Gson().toJson(vo)));
+    ResultActions resultActions =
+            mockMvc
+            .perform(post("/api/admin/smallcategory").contentType(MediaType.APPLICATION_JSON).content(new Gson().toJson(vo)));
 
-	resultActions
-	.andExpect(status().isCreated())
-	.andDo(print())
-	.andExpect(jsonPath("$.result", is("success")))
-	//.andExpect(jsonPath("$.data", is(1)))
-	;
+    resultActions
+    .andExpect(status().isCreated())
+    .andDo(print())
+    .andExpect(jsonPath("$.result", is("success")))
+    //.andExpect(jsonPath("$.data", is(1)))
+    ;
 }
 /**
  * 관리자가 2차 카테고리 (아름다운반팔꼼데가르송)를 등록하는 테스트메소드 (실패케이스- 카테고리명 10자 이상)
@@ -1209,31 +1236,34 @@ public void testAddSmallCategory_Success() throws Exception{
  */
 @Test
 public void testAddSmallCategory_Fail() throws Exception{
-	testAddBigCategory("상의");
+    testAddBigCategory("상의");
 
-	SmallCategoryVo vo = new SmallCategoryVo();
-	vo.setName("아름다운반팔꼼데가르송");
-	vo.setBigcategoryNo(adminDao.getCurrentInsertBigCategoryNo());
+    SmallCategoryVo vo = new SmallCategoryVo();
+    vo.setName("아름다운반팔꼼데가르송");
+    vo.setBigcategoryNo(adminDao.getCurrentInsertBigCategoryNo());
 
-	ResultActions resultActions =
-			mockMvc
-			.perform(post("/api/admin/smallcategory").contentType(MediaType.APPLICATION_JSON).content(new Gson().toJson(vo)));
+    ResultActions resultActions =
+            mockMvc
+            .perform(post("/api/admin/smallcategory").contentType(MediaType.APPLICATION_JSON).content(new Gson().toJson(vo)));
 
-	resultActions
-	.andExpect(status().isBadRequest())
-	.andDo(print())
-	.andExpect(jsonPath("$.result", is("fail")))
-	//.andExpect(jsonPath("$.data", is(1)))
-	;
+    resultActions
+    .andExpect(status().isBadRequest())
+    .andDo(print())
+    .andExpect(jsonPath("$.result", is("fail")))
+    //.andExpect(jsonPath("$.data", is(1)))
+    ;
 }
 
 ```
 
 ---
 
-## 11 관리자 2차 카테고리 수정 API 
+11 관리자 2차 카테고리 수정 API
+-------------------------------
+
 ### (/api/admin/smallcategory)
--------------------------------------------------------
+
+---
 
 #### ■ request: put
 
@@ -1285,22 +1315,22 @@ public ResponseEntity<JSONResult> modifySmallCategory(@RequestBody @Valid SmallC
  */
 @Test
 public void testModifySmallCategory_Success() throws Exception{
-	testAddSmallCategory("상의",Arrays.asList("반팔")); // 선행작업 : 2차 카테고리 등록 (반팔)
+    testAddSmallCategory("상의",Arrays.asList("반팔")); // 선행작업 : 2차 카테고리 등록 (반팔)
 
-	SmallCategoryVo vo = new SmallCategoryVo();
-	vo.setNo(adminDao.getCurrentInsertSmallCategoryNo());
-	vo.setName("칠부팔");
+    SmallCategoryVo vo = new SmallCategoryVo();
+    vo.setNo(adminDao.getCurrentInsertSmallCategoryNo());
+    vo.setName("칠부팔");
 
-	ResultActions resultActions =
-			mockMvc
-			.perform(put("/api/admin/smallcategory").contentType(MediaType.APPLICATION_JSON).content(new Gson().toJson(vo)));
+    ResultActions resultActions =
+            mockMvc
+            .perform(put("/api/admin/smallcategory").contentType(MediaType.APPLICATION_JSON).content(new Gson().toJson(vo)));
 
-	resultActions
-	.andExpect(status().isOk())
-	.andDo(print())
-	.andExpect(jsonPath("$.result", is("success")))
-	//.andExpect(jsonPath("$.data", is(1)))
-	;
+    resultActions
+    .andExpect(status().isOk())
+    .andDo(print())
+    .andExpect(jsonPath("$.result", is("success")))
+    //.andExpect(jsonPath("$.data", is(1)))
+    ;
 }
 
 /**
@@ -1309,31 +1339,34 @@ public void testModifySmallCategory_Success() throws Exception{
  */
 @Test
 public void testModifySmallCategory_Fail() throws Exception{
-	testAddSmallCategory("상의",Arrays.asList("반팔")); // 선행작업 : 2차 카테고리 등록 (반팔)
+    testAddSmallCategory("상의",Arrays.asList("반팔")); // 선행작업 : 2차 카테고리 등록 (반팔)
 
-	SmallCategoryVo vo = new SmallCategoryVo();
-	vo.setNo(adminDao.getCurrentInsertSmallCategoryNo());
-	vo.setName("아름다운꼼데가르송칠부팔");
+    SmallCategoryVo vo = new SmallCategoryVo();
+    vo.setNo(adminDao.getCurrentInsertSmallCategoryNo());
+    vo.setName("아름다운꼼데가르송칠부팔");
 
-	ResultActions resultActions =
-			mockMvc
-			.perform(put("/api/admin/smallcategory").contentType(MediaType.APPLICATION_JSON).content(new Gson().toJson(vo)));
+    ResultActions resultActions =
+            mockMvc
+            .perform(put("/api/admin/smallcategory").contentType(MediaType.APPLICATION_JSON).content(new Gson().toJson(vo)));
 
-	resultActions
-	.andExpect(status().isBadRequest())
-	.andDo(print())
-	.andExpect(jsonPath("$.result", is("fail")))
-	//.andExpect(jsonPath("$.data", is(1)))
-	;
+    resultActions
+    .andExpect(status().isBadRequest())
+    .andDo(print())
+    .andExpect(jsonPath("$.result", is("fail")))
+    //.andExpect(jsonPath("$.data", is(1)))
+    ;
 }
 
 ```
 
 ---
 
-## 12 관리자 2차 카테고리 삭제 API 
+12 관리자 2차 카테고리 삭제 API
+-------------------------------
+
 ### (/api/admin/smallcategory)
--------------------------------------------------------
+
+---
 
 #### ■ request: delete
 
@@ -1369,30 +1402,33 @@ public JSONResult removeSmallCategory(@RequestBody SmallCategoryVo vo) {
  */
 @Test
 public void testRemoveSmallCategory() throws Exception{
-	testAddSmallCategory("상의",Arrays.asList("반팔","카라티")); // 선행작업 : 2차 카테고리 등록
+    testAddSmallCategory("상의",Arrays.asList("반팔","카라티")); // 선행작업 : 2차 카테고리 등록
 
-	SmallCategoryVo vo = new SmallCategoryVo();
-	vo.setNo(adminDao.getCurrentInsertSmallCategoryNo());
+    SmallCategoryVo vo = new SmallCategoryVo();
+    vo.setNo(adminDao.getCurrentInsertSmallCategoryNo());
 
-	ResultActions resultActions =
-			mockMvc
-			.perform(delete("/api/admin/smallcategory").contentType(MediaType.APPLICATION_JSON).content(new Gson().toJson(vo)));
+    ResultActions resultActions =
+            mockMvc
+            .perform(delete("/api/admin/smallcategory").contentType(MediaType.APPLICATION_JSON).content(new Gson().toJson(vo)));
 
-	resultActions
-	.andDo(print())
-	.andExpect(status().isOk())
-	.andExpect(jsonPath("$.result", is("success")))
-	.andExpect(jsonPath("$.data", is(1)))
-	;
+    resultActions
+    .andDo(print())
+    .andExpect(status().isOk())
+    .andExpect(jsonPath("$.result", is("success")))
+    .andExpect(jsonPath("$.data", is(1)))
+    ;
 }
 
 ```
 
 ---
 
-## 13 관리자 카테고리 목록조회 API 
+13 관리자 카테고리 목록조회 API
+-------------------------------
+
 ### (/api/admin/category/list)
--------------------------------------------------------
+
+---
 
 #### ■ request: get
 

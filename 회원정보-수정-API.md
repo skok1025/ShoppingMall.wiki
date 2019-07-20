@@ -1,7 +1,7 @@
 
 ---
 
-2 회원정보수정 API (회원계정 (Customer-Controller) API)
+회원정보수정 API (회원계정 (Customer-Controller) API)
 ------------------
 
 ### (/api/customer/account)

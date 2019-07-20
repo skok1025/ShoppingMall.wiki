@@ -1,7 +1,7 @@
 ## 시나리오
 -----------
 
-<a href='docs/시나리오.md'>시나리오 링크</a>
+<a href='https://github.com/skok1025/ShoppingMall-2week-/blob/master/docs/%EC%8B%9C%EB%82%98%EB%A6%AC%EC%98%A4.md'>시나리오 링크</a>
 
 
 ## 응답 코드

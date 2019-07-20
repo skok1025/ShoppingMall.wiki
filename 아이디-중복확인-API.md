@@ -1,7 +1,7 @@
 
 ---
 
-아이디 중복확인 API
+아이디 중복확인 API (회원계정 (Customer-Controller) API)
 ---------------------
 
 ### (/api/customer/checkId)

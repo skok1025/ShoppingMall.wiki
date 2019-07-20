@@ -1,6 +1,6 @@
 ---
 
-회원비밀번호 수정 API
+회원비밀번호 수정 API (회원계정 (Customer-Controller) API)
 -----------------------
 
 ### (/api/customer/account/pw)

@@ -1,6 +1,7 @@
 ---
 
-관리자 2차 카테고리 삭제 API
+관리자 2차 카테고리 삭제 API (관리자 카테고리 관리
+(Admin-Controller) API)
 -------------------------------
 
 ### (/api/admin/smallcategory)

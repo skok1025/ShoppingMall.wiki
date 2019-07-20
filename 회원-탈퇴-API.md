@@ -1,7 +1,7 @@
 
 ---
 
-회원탈퇴 API
+회원탈퇴 API (회원계정 (Customer-Controller) API)
 --------------
 
 ### (/api/customer/account)

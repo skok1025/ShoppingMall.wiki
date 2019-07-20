@@ -1,7 +1,7 @@
 
 ---
 
-4 회원탈퇴 API
+회원탈퇴 API
 --------------
 
 ### (/api/customer/account)

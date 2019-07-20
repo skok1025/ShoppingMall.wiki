@@ -1,7 +1,7 @@
 
 ---
 
-로그인 API
+로그인 API (회원계정 (Customer-Controller) API)
 ------------
 
 ### (/api/customer/auth)

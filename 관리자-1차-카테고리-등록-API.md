@@ -1,6 +1,7 @@
 
 ---
-관리자 1차 카테고리 등록 API
+관리자 1차 카테고리 등록 API (관리자 카테고리 관리
+(Admin-Controller) API)
 ------------------------------
 
 ### (/api/admin/bigcategory)

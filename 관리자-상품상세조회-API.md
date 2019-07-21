@@ -33,6 +33,8 @@
                  - smallcategoryNo : 상품 소분류 번호
                  - goodsImagesList : 이미지 리스트
                  - goodsDetailList : 상품 옵션 리스트
+                 - bigcategoryName : 1차 카테고리명
+                 - smallcategoryName : 2차 카테고리명
                 
 
 

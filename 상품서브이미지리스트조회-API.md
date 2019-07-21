@@ -27,16 +27,16 @@
 #### ■ 실제동작코드
 
 ```java
-@ApiOperation(value = "상품 메인이미지 조회")
+@ApiOperation(value = "상품서브이미지리스트조회")
 	@ApiImplicitParams({
-		@ApiImplicitParam(name = "goodsNo", value = "상품 번호", required = true, dataType = "Long", defaultValue = "") 
+			@ApiImplicitParam(name = "goodsNo", value = "상품 번호", required = true, dataType = "Long", defaultValue = "") 
 	})
-	@GetMapping("/mainimage/{goodsNo}")
-	public JSONResult getMainImage(@PathVariable(value="goodsNo") Long goodsNo) {
+	@GetMapping("/subimagelist/{goodsNo}")
+	public JSONResult getSubimagelist(@PathVariable(value="goodsNo") Long goodsNo) {
 		
-		GoodsImagesVo vo = goodsService.getMainImage(goodsNo);
+		List<GoodsImagesVo> list = goodsService.getSubImageList(goodsNo);
 		
-		return JSONResult.success("상품 메인이미지 조회 성공", vo);
+		return JSONResult.success("상품 서브이미지 조회 성공", list);
 	}
 ```
 

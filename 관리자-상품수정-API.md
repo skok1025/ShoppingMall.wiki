@@ -16,7 +16,7 @@
 
 #### ■ response:
 
--	성공: 관리자 2차 카테고리 수정 성공 (code:200, result:success,data: 수정한 상품 vo)
+-	성공: 관리자 상품수정 성공 (code:200, result:success,data: 수정한 상품 vo)
 -                  ※ 수정한 상품 vo
                          - no : 수정할 상품번호
                          - name : 상품명

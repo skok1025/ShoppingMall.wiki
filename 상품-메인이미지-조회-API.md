@@ -16,8 +16,8 @@
 
 #### ■ response:
 
--	성공: 상품 상세 조회 성공 (code:200, result:success,data: 상품메인이미지 정보)
--             ※ 상품정보 (GoodsVo)
+-	성공: 상품 메인이미지 조회 성공 (code:200, result:success,data: 상품메인이미지 정보)
+-             ※ 상품메인이미지 정보 (GoodsImagesVo)
                  - no : 상품이미지번호
                  - goodsNo : 상품번호
                  - image : 이미지명

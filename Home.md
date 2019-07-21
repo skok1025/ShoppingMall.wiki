@@ -3,6 +3,8 @@
 
 <a href='https://github.com/skok1025/ShoppingMall-2week-/blob/master/docs/%EC%8B%9C%EB%82%98%EB%A6%AC%EC%98%A4.md'>시나리오 링크</a>
 
+## VO @Vaild
+[바로가기](https://github.com/skok1025/ShoppingMall-2week-/wiki/VO-@Valid)
 
 ## 응답 코드
 -----------

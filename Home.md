@@ -4,7 +4,7 @@
 <a href='https://github.com/skok1025/ShoppingMall-2week-/blob/master/docs/%EC%8B%9C%EB%82%98%EB%A6%AC%EC%98%A4.md'>시나리오 링크</a>
 
 ## API List 작성하면서 발생한 고민거리
-[Vo @Vaild](https://github.com/skok1025/ShoppingMall-2week-/wiki/VO-@Valid)
+[Vo @Vaild](https://github.com/skok1025/ShoppingMall-2week-/wiki/VO-@Valid) <BR>
 [외래키 삭제시, 트랜잭션처리 {Procedure VS 일반쿼리}]()
 ## 응답 코드
 -----------

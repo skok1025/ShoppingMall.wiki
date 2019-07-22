@@ -9,17 +9,20 @@
 ## 1. procedure
 <img src='https://github.com/skok1025/ShoppingMall_backend/blob/master/docs/quest/1%EC%B0%A8%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC%EC%82%AD%EC%A0%9C%ED%94%84%EB%A1%9C%EC%8B%9C%EC%A0%80.PNG'/>
 ```
-<img src='https://github.com/skok1025/ShoppingMall_backend/blob/master/docs/quest/%ED%94%84%EB%A1%9C%EC%8B%9C%EC%A0%80%EC%8B%A4%ED%96%89%EC%86%8D%EB%8F%84.PNG'/>
     DB 내장 객체 procedure 을 이용해 트랜잭션단위로 묶었을 때,
     실행속도는 16mils
 ```
+<img src='https://github.com/skok1025/ShoppingMall_backend/blob/master/docs/quest/%ED%94%84%EB%A1%9C%EC%8B%9C%EC%A0%80%EC%8B%A4%ED%96%89%EC%86%8D%EB%8F%84.PNG'/>
+
+
 
 ## 2. @Transactional
 <img src='https://github.com/skok1025/ShoppingMall_backend/blob/master/docs/quest/%EC%84%9C%EB%B9%84%EC%8A%A4%ED%8A%B8%EB%9E%9C%EC%9E%AD%EC%85%94%EB%84%90.PNG'/>
 ```
-<img src='https://github.com/skok1025/ShoppingMall_backend/blob/master/docs/quest/%EC%9D%BC%EB%B0%98%EC%BF%BC%EB%A6%AC%EC%8B%A4%ED%96%89%EC%86%8D%EB%8F%84.PNG'/>
    일반쿼리를 호출하는 dao 메소드를 @Transactional을 이용해 트랜잭션단위로 묶었을 때
    1mils + 0mils + 2mils = 4mils
 ```
+<img src='https://github.com/skok1025/ShoppingMall_backend/blob/master/docs/quest/%EC%9D%BC%EB%B0%98%EC%BF%BC%EB%A6%AC%EC%8B%A4%ED%96%89%EC%86%8D%EB%8F%84.PNG'/>
+
 
 ### 결론 : 서비스 단의 @Transactional 을 이용하기로 결정

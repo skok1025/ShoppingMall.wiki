@@ -5,6 +5,8 @@
 ### 해결책
  - 해결책은 크게 **DB 내장객체 Procedure**를 사용하여 연속적인 외래키 삭제 작업을 트랜잭션단위로 묶는 방법과
    서비스 메소드를 @Transactional 어노테이션을 이용하여 일반쿼리를 호출하는 dao 메소드를 트랜잭션 단위로 묶는 방법이 있었다.
+ 
+ - Stored Procedure(SP) 가 mils 단위까지 비교하면 빠르고 **중요한 비지니스 로직** 의 경우는 관리적인 측면에서 SP 로 만드는 추세라고 들었다. 
 
 ## 1. procedure
 <img src='https://github.com/skok1025/ShoppingMall_backend/blob/master/docs/quest/1%EC%B0%A8%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC%EC%82%AD%EC%A0%9C%ED%94%84%EB%A1%9C%EC%8B%9C%EC%A0%80.PNG'/>
@@ -29,4 +31,7 @@
 <img src='https://github.com/skok1025/ShoppingMall_backend/blob/master/docs/quest/%EC%9D%BC%EB%B0%98%EC%BF%BC%EB%A6%AC%EC%8B%A4%ED%96%89%EC%86%8D%EB%8F%84.PNG'/>
 
 
-### 결론 : 서비스 단의 @Transactional 을 이용하기로 결정
+### 결론 : 대부분은 서비스 단의 @Transactional 을 이용하기로 결정
+### 결정이유
+  - Stored Procedure 를 작성하였을 때, 익숙치 않기에 개발시간이 오래걸린다.
+  - 중요한 비지니스 로직인 경우는 Stored Procedure를 이용하는 것이 관리적인 측면에서 옳다고 생각한다.

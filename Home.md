@@ -5,7 +5,7 @@
 
 ## API List 작성하면서 발생한 고민거리
 - [Vo @Vaild](https://github.com/skok1025/ShoppingMall-2week-/wiki/VO-@Valid) 
-- [외래키 삭제시, 트랜잭션처리 {Procedure VS 일반쿼리}]()
+- [외래키 삭제시, 트랜잭션처리 {Procedure VS 일반쿼리}](https://github.com/skok1025/ShoppingMall_backend/wiki/%EC%99%B8%EB%9E%98-%ED%82%A4-%EC%82%AD%EC%A0%9C-%EC%8B%9C,-%ED%8A%B8%EB%9E%9C%EC%9E%AD%EC%85%98-%EC%B2%98%EB%A6%AC-Procedure-Vs-@Transactional)
 ## 응답 코드
 -----------
 

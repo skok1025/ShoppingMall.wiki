@@ -1,6 +1,7 @@
 ## 문제 발생
  - **1차 카테고리**를 삭제하기 위해서는 그 하위에 종속되어 있는 **2차 카테고리**를 삭제해야 하고 2차 카테고리 번호를 외래키로 가지는 상품테이블의 내용을 바꿔야 한다는 문제점이 있었다.
 <img src='https://github.com/skok1025/ShoppingMall_backend/blob/master/docs/quest/%EC%99%B8%EB%9E%98%ED%82%A4%EC%82%AD%EC%A0%9C.PNG'/>
+
 ### 해결책
  - 해결책은 크게 **DB 내장객체 Procedure**를 사용하여 연속적인 외래키 삭제 작업을 트랜잭션단위로 묶는 방법과
    서비스 메소드를 @Transactional 어노테이션을 이용하여 일반쿼리를 호출하는 dao 메소드를 트랜잭션 단위로 묶는 방법이 있었다.

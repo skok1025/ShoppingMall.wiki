@@ -8,7 +8,7 @@
 
   - ***외래키 위반***이라는 문제가 발생한 것이다. 없는 상품번호를 tblGoodsImages 넣으려고 하니 문제가 발생한다는 것이었다.
   - 무엇이 문제인지 한참을 고민한 결과, 테스트 메소드가 종료된 후에 **롤백**이 일어난다는 문제가 있었다. 
-  - Auto Increment 를 설정한 tblGoods 의 no 컬럼은 롤백을 하더라도 증가한 상태를 유지하지만
+  - **Auto Increment** 를 설정한 tblGoods 의 no 컬럼은 **롤백을 하더라도 증가한 상태를 유지**하지만
   - max(no)를 가지고 오려 해도 DB는 깨끗해진 상태여서 0이 나왔기 때문에 adminDao.getCurrentInsertGoodsNo() + 1 은 항상 1이 나오는 상태였다 
  
 

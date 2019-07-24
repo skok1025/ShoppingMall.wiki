@@ -8,6 +8,7 @@
 - [상품 등록 시, 일어나는 연쇄작업 (상품추가 -> 이미지추가 -> 상품 옵션추가)](https://github.com/skok1025/ShoppingMall/wiki/%EC%83%81%ED%92%88-%EB%93%B1%EB%A1%9D-%EC%8B%9C,-%EC%9D%BC%EC%96%B4%EB%82%98%EB%8A%94-%EC%97%B0%EC%87%84%EC%9E%91%EC%97%85)
 - [외래키 삭제시, 트랜잭션처리 {Procedure VS 일반쿼리}](https://github.com/skok1025/ShoppingMall_backend/wiki/%EC%99%B8%EB%9E%98-%ED%82%A4-%EC%82%AD%EC%A0%9C-%EC%8B%9C,-%ED%8A%B8%EB%9E%9C%EC%9E%AD%EC%85%98-%EC%B2%98%EB%A6%AC-Stored-Procedure-Vs-@Transactional)
 - [API Test 시, 테스트가 끝나고 DB 상태 cleanup()](https://github.com/skok1025/ShoppingMall/wiki/API-Test-%EC%8B%9C,-%ED%85%8C%EC%8A%A4%ED%8A%B8%EA%B0%80-%EB%81%9D%EB%82%98%EA%B3%A0-DB-%EC%83%81%ED%83%9C-cleanup())
+- [Backend API GlobalExceptionHandler]()
 
 ## 응답 코드
 -----------

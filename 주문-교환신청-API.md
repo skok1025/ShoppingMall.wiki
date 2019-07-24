@@ -20,7 +20,8 @@
       - cancelCnt : 취소수량
       - cancelReason : 취소사유
       - status : 처리상태
-```### 
+```
+ 
 #### ■ response:
 
 -	성공: 주문 교환신청 성공 (code:201, result:success,data: 1)

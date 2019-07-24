@@ -17,7 +17,7 @@
 #### ■ response:
 
 -	성공: 관리자 상품상세조회 성공 (code:200, result:success,data: 관리자 상품상세정보 vo)
-             ※ 관리자 상품상세 정보 (GoodsVo)
+-             ※ 관리자 상품상세 정보 (GoodsVo)
                  - no : 상품번호
                  - name : 상품명
                  - seillingPrice : 판매가격

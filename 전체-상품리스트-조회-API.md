@@ -21,6 +21,7 @@
                  - no : 상품번호
                  - name : 상품명
                  - thumbnail : 메인 썸네일 이미지
+                 - detail : 상품설명
                  - bigcategoryName : 1차 카테고리명
                  - smallcategoryName : 2차 카테고리명
 

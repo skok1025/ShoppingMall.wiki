@@ -16,7 +16,7 @@
 
 #### ■ response:
 
--	성공: 관리자 1차 카테고리 등록 성공 (code:201, result:success,data: 등록된 상품 vo)
+-	성공: 관리자 1차 카테고리 등록 성공 (code:201, result:success,data: 등록된 상품 vo (x) 1 (o))
 
 -	실패
 

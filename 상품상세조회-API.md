@@ -20,6 +20,7 @@
 -             ※ 상품정보 (GoodsVo)
                  - no : 상품번호
                  - name : 상품명
+                 - seillingPrice : 판매가격
                  - detail : 상품설명
                  - regdate : 등록일
                  - material : 원재료

@@ -14,7 +14,8 @@
 
 -	BasketVo: 수정된 장바구니 정보
     - BasketVo
-        - no : 장바구니 번호
+        - basketCode : 장바구니 코드
+        - goodsDetailNo : 상품 상세번호
         - cnt : 수정된 장바구니 수량
    
 

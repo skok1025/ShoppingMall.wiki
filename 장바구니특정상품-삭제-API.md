@@ -4,7 +4,7 @@
 (Basket-Controller) API)
 ------------------------------
 
-### (/api/basket/remove)
+### (/api/basket/remove/{goodsDetailNo}/{basketCode})
 
 ---
 
@@ -12,7 +12,8 @@
 
 #### ■ params:
 
--	basketNo : 삭제할 장바구니 번호 (pk)
+-       goodsDetailNo : 삭제할 상품 상세번호
+-	basketCode : 삭제할 장바구니 코드 
    
 
 

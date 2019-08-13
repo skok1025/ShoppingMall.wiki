@@ -28,6 +28,7 @@
                  - memberName: 회원명
                  - orderName: 주문자명
                  - orderTel: 주문자이름
+                 - thumbnail : 상품 대표이미지
 
 
 #### ■ 실제동작코드

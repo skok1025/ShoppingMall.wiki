@@ -12,11 +12,11 @@
 
 #### ■ params:
 
--	OrderVo: 고객이 주문한 orderVo
+-	OrderVo: 고객이 주문한 orderVo 
 
 #### ■ response:
 
--	성공: 고객 주문등록 성공 (code:201, result:success,data: 등록된 주문 vo)
+-	성공: 고객 주문등록 성공 (code:201, result:success,data: 등록된 주문 vo -> change 1)
 
 -	실패
 

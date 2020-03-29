@@ -13,7 +13,7 @@
 
 #### ■ params:
 
--	BigCategoryVo : 관리자가 삭제할 1차카테고리 vo(번호포함)
+-	no : 관리자가 삭제할 1차카테고리 no(번호포함)
 
 #### ■ response:
 

@@ -12,7 +12,7 @@
 
 #### ■ params:
 
--	SmallCategoryVo : 관리자가 삭제할 2차카테고리 vo(번호)
+-	no: 관리자가 삭제할 2차카테고리 no(번호)
 
 #### ■ response:
 
